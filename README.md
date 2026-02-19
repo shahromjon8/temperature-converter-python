@@ -2,7 +2,7 @@
 
 ## English version
 
-### 🧮 Description
+### Description
 
 A console application for converting temperatures between Celsius, Fahrenheit, and Kelvin.
 
@@ -10,7 +10,7 @@ The program supports two input modes: manual entry from the keyboard and batch p
 
 ---
 
-### ⚙️ Features
+### Features
 
 - Convert between °C, °F, and K
 - Two input modes:
@@ -21,13 +21,13 @@ The program supports two input modes: manual entry from the keyboard and batch p
 
 ---
 
-### 💻 Requirements
+### Requirements
 
 - Python 3.6 or higher (no additional libraries)
 
 ---
 
-### 🚀 Installation & Running
+### Installation & Running
 
 1. Download temperature_converter.py
 2. Run:
@@ -36,7 +36,7 @@ python temperature_converter.py
 
 ---
 
-### 📖 Usage
+### Usage
 
 #### Main Menu
 
@@ -71,7 +71,7 @@ Results are saved to output.txt.
 
 ---
 
-### ⚠️ Error Messages
+### Error Messages
 
 - Non-numeric input → error message  
 - Invalid unit → error message  
@@ -79,7 +79,7 @@ Results are saved to output.txt.
 
 ---
 
-### 🧪 Examples
+### Examples
 
 #### Console
 
@@ -103,7 +103,7 @@ Output:
 
 ---
 
-### 📁 Project Structure
+### Project Structure
 
 .
 ├── temperature_converter.py   # Main program  
@@ -113,13 +113,13 @@ Output:
 
 ---
 
-### 🧹 Code Style
+### Code Style
 
 The code follows PEP 8 guidelines and is formatted for readability.
 
 ---
 
-### 👤 Author
+### Author
 
 Sh.I. Khudoyberdiev  
 Year: 2026
@@ -130,7 +130,7 @@ Contacts: khudoiberdiev2000@gmail.com
 
 ## Русская версия
 
-### 🧮 Описание
+### Описание
 
 Консольное приложение для перевода температуры между шкалами Цельсия, Фаренгейта и Кельвина.
 
@@ -138,7 +138,7 @@ Contacts: khudoiberdiev2000@gmail.com
 
 ---
 
-### ⚙️ Возможности
+### Возможности
 
 - Перевод между °C, °F и K
 - Два режима:
@@ -149,13 +149,13 @@ Contacts: khudoiberdiev2000@gmail.com
 
 ---
 
-### 💻 Требования
+### Требования
 
 - Python 3.6 или выше (дополнительные библиотеки не требуются)
 
 ---
 
-### 🚀 Установка и запуск
+### Установка и запуск
 
 1. Скачайте temperature_converter.py
 2. Запустите:
@@ -164,7 +164,7 @@ python temperature_converter.py
 
 ---
 
-### 📖 Использование
+### Использование
 
 #### Главное меню
 
@@ -199,7 +199,7 @@ python temperature_converter.py
 
 ---
 
-### ⚠️ Сообщения об ошибках
+### Сообщения об ошибках
 
 - Не число → сообщение об ошибке  
 - Неверная единица → сообщение об ошибке  
@@ -207,7 +207,7 @@ python temperature_converter.py
 
 ---
 
-### 🧪 Примеры
+### Примеры
 
 #### Консоль
 
@@ -231,7 +231,7 @@ input.txt:
 
 ---
 
-### 📁 Структура проекта
+### Структура проекта
 
 .
 ├── temperature_converter.py   # Основной файл программы  
@@ -241,13 +241,13 @@ input.txt:
 
 ---
 
-### 🧹 Стиль кода
+### Стиль кода
 
 Код соответствует стандарту PEP 8 и оформлен для удобочитаемости.
 
 ---
 
-### 👤 Автор
+### Автор
 
 Ш.И. Худойбердиев  
 Год: 2026
